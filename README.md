@@ -79,14 +79,11 @@ I enjoy going beyond using AI tools — understanding the underlying concepts, e
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmrShams9&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=AmrShams9&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmrShams9&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AmrShams9&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=AmrShams9&theme=tokyonight&hide_border=true)
-
----
-
+![GitHub Streak](https://streak-stats.demolab.com/?user=AmrShams9&theme=tokyonight&hide_border=true)
 ## 🤝 Let's Connect
 
 - **GitHub:** [@AmrShams9](https://github.com/AmrShams9)
